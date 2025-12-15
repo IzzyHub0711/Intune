@@ -1,0 +1,62 @@
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies/$entity",
+  "id": "856e653f-ff02-4831-950e-8b2a97559627",
+  "templateId": null,
+  "displayName": "CA013: Block device code flow",
+  "createdDateTime": "2025-11-21T21:57:51.0731343Z",
+  "modifiedDateTime": "2025-11-26T15:05:07.1752398Z",
+  "state": "enabled",
+  "deletedDateTime": null,
+  "partialEnablementStrategy": null,
+  "sessionControls": null,
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [
+      "all"
+    ],
+    "platforms": null,
+    "locations": null,
+    "times": null,
+    "deviceStates": null,
+    "devices": null,
+    "clientApplications": null,
+    "applications": {
+      "includeApplications": [
+        "All"
+      ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": [],
+      "applicationFilter": null
+    },
+    "users": {
+      "includeUsers": [],
+      "excludeUsers": [
+        "f18de69a-c7d5-4008-851b-96c2665410ca",
+        "cb378c96-6f0d-4216-bfe1-1c230f1afcd2"
+      ],
+      "includeGroups": [
+        "625c6a69-ce91-417b-9d45-d1119aeb5185"
+      ],
+      "excludeGroups": [],
+      "includeRoles": [],
+      "excludeRoles": [],
+      "includeGuestsOrExternalUsers": null,
+      "excludeGuestsOrExternalUsers": null
+    },
+    "authenticationFlows": {
+      "transferMethods": "deviceCodeFlow,authenticationTransfer"
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [
+      "block"
+    ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": [],
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('856e653f-ff02-4831-950e-8b2a97559627')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength": null
+  }
+}

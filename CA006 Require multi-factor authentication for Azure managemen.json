@@ -1,0 +1,59 @@
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies/$entity",
+  "id": "881a32fe-b05f-42fb-84c9-b1d5202f732b",
+  "templateId": null,
+  "displayName": "CA006: Require multi-factor authentication for Azure management",
+  "createdDateTime": "2025-11-21T21:55:48.5922902Z",
+  "modifiedDateTime": "2025-11-26T16:12:14.0815199Z",
+  "state": "enabled",
+  "deletedDateTime": null,
+  "partialEnablementStrategy": null,
+  "sessionControls": null,
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [
+      "all"
+    ],
+    "platforms": null,
+    "locations": null,
+    "times": null,
+    "deviceStates": null,
+    "devices": null,
+    "clientApplications": null,
+    "applications": {
+      "includeApplications": [
+        "All"
+      ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": [],
+      "applicationFilter": null
+    },
+    "users": {
+      "includeUsers": [],
+      "excludeUsers": [
+        "f18de69a-c7d5-4008-851b-96c2665410ca",
+        "cb378c96-6f0d-4216-bfe1-1c230f1afcd2"
+      ],
+      "includeGroups": [
+        "625c6a69-ce91-417b-9d45-d1119aeb5185"
+      ],
+      "excludeGroups": [],
+      "includeRoles": [],
+      "excludeRoles": [],
+      "includeGuestsOrExternalUsers": null,
+      "excludeGuestsOrExternalUsers": null
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [
+      "mfa"
+    ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": [],
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('881a32fe-b05f-42fb-84c9-b1d5202f732b')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength": null
+  }
+}

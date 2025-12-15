@@ -1,0 +1,91 @@
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies/$entity",
+  "id": "a1ee04cb-e301-46a7-b509-fd5194a1b95d",
+  "templateId": null,
+  "displayName": "CA001: Require multifactor authentication for admins",
+  "createdDateTime": "2025-11-21T21:56:28.3495074Z",
+  "modifiedDateTime": "2025-11-26T15:02:05.6295633Z",
+  "state": "enabled",
+  "deletedDateTime": null,
+  "partialEnablementStrategy": null,
+  "sessionControls": null,
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [
+      "all"
+    ],
+    "platforms": null,
+    "times": null,
+    "deviceStates": null,
+    "devices": null,
+    "clientApplications": null,
+    "applications": {
+      "includeApplications": [
+        "All"
+      ],
+      "excludeApplications": [],
+      "includeUserActions": [],
+      "includeAuthenticationContextClassReferences": [],
+      "applicationFilter": null
+    },
+    "users": {
+      "includeUsers": [],
+      "excludeUsers": [
+        "f18de69a-c7d5-4008-851b-96c2665410ca",
+        "cb378c96-6f0d-4216-bfe1-1c230f1afcd2"
+      ],
+      "includeGroups": [],
+      "excludeGroups": [],
+      "includeRoles": [
+        "9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3",
+        "c430b396-e693-46cc-96f3-db01bf8bb62a",
+        "5b784334-f94b-471a-a387-e7219fc49ca2",
+        "c4e39bd9-1100-46d3-8c65-fb160da0071f",
+        "0526716b-113d-4c15-b2c8-68e3c22b9f80",
+        "b0f54661-2d74-4c50-afa3-1ec803f12efe",
+        "158c047a-c907-4556-b7ef-446551a6b5f7",
+        "7698a772-787b-4ac8-901f-60d6b08affd2",
+        "17315797-102d-40b4-93e0-432062caca18",
+        "b1be1c3e-b65d-4f19-8427-f6fa0d97feb9",
+        "8329153b-31d0-4727-b945-745eb3bc5f31",
+        "44367163-eba1-44c3-98af-f5787879f96a",
+        "29232cdf-9323-42fd-ade2-1d097af3e4de",
+        "31392ffb-586c-42d1-9346-e59415a2cc4e",
+        "62e90394-69f5-4237-9190-012177145e10",
+        "f2ef992c-3afb-46b9-b7cf-a126ee74c451",
+        "a9ea8996-122f-4c74-9520-8edcd192826c",
+        "fdd7a751-b60b-444a-984c-02652fe8fa1c",
+        "729827e3-9c14-49f7-bb1b-9608f156bbb8",
+        "3a2c62db-5318-420d-8d74-23affee5d9d5",
+        "2b745bdf-0803-4d80-aa65-822c4493daac",
+        "d37c8bed-0711-4417-ba38-b4abe66ce4c2",
+        "194ae4cb-b126-40b2-bd5b-6091b380977d",
+        "f28a1f50-f6e7-4571-818b-6a12f2af6b6c",
+        "69091246-20e8-4a56-aa4d-066075b2a7a8",
+        "fe930be7-5e62-47db-91af-98c3a49a38b1",
+        "11451d60-acb2-45eb-a7d6-43d0f0125c13",
+        "810a2642-a034-447f-a5e8-41beaa378541"
+      ],
+      "excludeRoles": [],
+      "includeGuestsOrExternalUsers": null,
+      "excludeGuestsOrExternalUsers": null
+    },
+    "locations": {
+      "includeLocations": [
+        "All"
+      ],
+      "excludeLocations": []
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [
+      "mfa"
+    ],
+    "customAuthenticationFactors": [],
+    "termsOfUse": [],
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('a1ee04cb-e301-46a7-b509-fd5194a1b95d')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength": null
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies/$entity",
+  "id": "5ee7387f-eaab-478b-bf9c-8b0e843432ad",
+  "templateId": null,
+  "displayName": "CA002: Securing security info registration",
+  "createdDateTime": "2025-11-21T21:56:00.9588Z",
+  "modifiedDateTime": "2025-11-26T16:16:51.484241Z",
+  "state": "enabled",
+  "deletedDateTime": null,
+  "partialEnablementStrategy": null,
+  "sessionControls": null,
+  "conditions": {
+    "userRiskLevels": [],
+    "signInRiskLevels": [],
+    "clientAppTypes": [
+      "all"
+    ],
+    "platforms": null,
+    "times": null,
+    "deviceStates": null,
+    "devices": null,
+    "clientApplications": null,
+    "applications": {
+      "includeApplications": [],
+      "excludeApplications": [],
+      "includeUserActions": [
+        "urn:user:registersecurityinfo"
+      ],
+      "includeAuthenticationContextClassReferences": [],
+      "applicationFilter": null
+    },
+    "users": {
+      "includeUsers": [],
+      "excludeUsers": [
+        "cb378c96-6f0d-4216-bfe1-1c230f1afcd2",
+        "f18de69a-c7d5-4008-851b-96c2665410ca"
+      ],
+      "includeGroups": [
+        "625c6a69-ce91-417b-9d45-d1119aeb5185"
+      ],
+      "excludeGroups": [],
+      "includeRoles": [],
+      "excludeRoles": [],
+      "includeGuestsOrExternalUsers": null,
+      "excludeGuestsOrExternalUsers": null
+    },
+    "locations": {
+      "includeLocations": [
+        "All"
+      ],
+      "excludeLocations": [
+        "1ec8bd99-f45a-4501-8ebf-c37987fc09a5"
+      ]
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [],
+    "customAuthenticationFactors": [],
+    "termsOfUse": [],
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('5ee7387f-eaab-478b-bf9c-8b0e843432ad')/grantControls/authenticationStrength/$entity",
+    "authenticationStrength": {
+      "id": "2b844d10-5e68-4d11-9bf5-e36b905ef06a",
+      "createdDateTime": "2025-11-26T13:32:59.4928382Z",
+      "modifiedDateTime": "2025-11-26T13:32:59.4928382Z",
+      "displayName": "Multifactor auth (no SMS)",
+      "description": "Multifactor auth (no SMS)",
+      "policyType": "custom",
+      "requirementsSatisfied": "mfa",
+      "allowedCombinations": [
+        "windowsHelloForBusiness",
+        "fido2",
+        "x509CertificateMultiFactor",
+        "deviceBasedPush",
+        "password,microsoftAuthenticatorPush",
+        "password,softwareOath",
+        "password,hardwareOath",
+        "federatedMultiFactor",
+        "microsoftAuthenticatorPush,federatedSingleFactor",
+        "softwareOath,federatedSingleFactor"
+      ],
+      "combinationConfigurations@odata.context": "https://graph.microsoft.com/beta/$metadata#identity/conditionalAccess/policies('5ee7387f-eaab-478b-bf9c-8b0e843432ad')/grantControls/authenticationStrength/combinationConfigurations",
+      "combinationConfigurations": []
+    }
+  }
+}
